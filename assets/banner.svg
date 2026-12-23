@@ -1,16 +1,56 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
   <title id="title">T_RAKON.17</title>
-  <desc id="desc">HTML · PHP · WORKFLOW BUILDER</desc>
+  <desc id="desc">TS / TSX · FLUTTER · LARAVEL · FULL-STACK</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#142536"/>
+    <linearGradient id="slate" x2="0" y2="1">
+      <stop stop-color="#111a2c"/>
+      <stop offset="1" stop-color="#07090f"/>
     </linearGradient>
+    <radialGradient id="energy">
+      <stop stop-color="#246b9d" stop-opacity=".56"/>
+      <stop offset=".6" stop-color="#293772" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#090d17" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#66e5ff"/>
+      <stop offset="1" stop-color="#9b85ff"/>
+    </linearGradient>
+    <linearGradient id="scan" x2="0" y2="1">
+      <stop stop-color="#66e5ff" stop-opacity="0"/>
+      <stop offset=".94" stop-color="#66e5ff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#66e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#81a9cf" stroke-opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="400" rx="24"/></clipPath>
   </defs>
-  <rect width="1200" height="400" rx="24" fill="url(#background)"/>
-  <rect x="24" y="24" width="1152" height="352" rx="16" fill="none" stroke="#303d4c"/>
-  <path d="M96 126h48" fill="none" stroke="#67e8f9" stroke-width="4" stroke-linecap="round"/>
-  <text x="92" y="222" fill="#f0f6fc" font-family="system-ui, sans-serif" font-size="88" font-weight="700">T_RAKON.17</text>
-  <text x="96" y="278" fill="#a9bed0" font-family="monospace" font-size="24" letter-spacing="3">HTML · PHP · WORKFLOW BUILDER</text>
-  <path d="m1014 155-48 45 48 45m62-90 48 45-48 45m-17-108-29 126" fill="none" stroke="#67e8f9" stroke-opacity=".32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <style>
+    .orbit { animation: spin 26s linear infinite; }
+    .ring { animation: spin 34s linear infinite reverse; }
+    .orbit, .ring { transform-origin: 910px 206px; }
+    .sweep { animation: scan-down 9s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes scan-down { from { transform: translateY(-80px); } to { transform: translateY(400px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit, .ring, .sweep { animation: none; }
+      .sweep { display: none; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="url(#slate)"/>
+    <ellipse cx="910" cy="206" rx="390" ry="295" fill="url(#energy)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <rect class="sweep" width="1200" height="80" fill="url(#scan)"/>
+    <g fill="none" stroke="url(#accent)">
+      <circle cx="910" cy="206" r="176" opacity=".23"/>
+      <circle cx="910" cy="206" r="122" opacity=".25"/>
+      <circle class="orbit" cx="910" cy="206" r="161" stroke-width="3" stroke-dasharray="142 259 84 527" opacity=".65"/>
+      <circle class="ring" cx="910" cy="206" r="139" stroke-width="2" stroke-dasharray="86 174 44 569" opacity=".58"/>
+    </g>
+    <path d="M54 110V54h56m980 0h56v56M54 290v56h56m980 0h56v-56" fill="none" stroke="#6f92b9" stroke-opacity=".48"/>
+    <path d="M91 119h118l15-12h55" fill="none" stroke="url(#accent)" stroke-width="2"/>
+    <text x="86" y="225" fill="#f2f7ff" font-family="system-ui, sans-serif" font-size="106" font-weight="800" letter-spacing="1">T_RAKON.17</text>
+    <text x="94" y="277" fill="#aee9ff" font-family="monospace" font-size="24" font-weight="bold" letter-spacing="1">TS / TSX · FLUTTER · LARAVEL · FULL-STACK</text>
+  </g>
 </svg>
