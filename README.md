@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,flutter,dart,laravel,php,js,java,git,github&amp;theme=dark" alt="">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,flutter,dart,laravel,php,js,java,godot,unity,git,github&amp;theme=dark" alt="">
 </p>
 
 <p align="center">
