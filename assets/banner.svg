@@ -1,6 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-  <title id="title">T_RAKON.17</title>
-  <desc id="desc">TS / TSX · FLUTTER · LARAVEL · FULL-STACK</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img">
   <defs>
     <linearGradient id="slate" x2="0" y2="1">
       <stop stop-color="#111a2c"/>
@@ -50,7 +48,5 @@
     </g>
     <path d="M54 110V54h56m980 0h56v56M54 290v56h56m980 0h56v-56" fill="none" stroke="#6f92b9" stroke-opacity=".48"/>
     <path d="M91 119h118l15-12h55" fill="none" stroke="url(#accent)" stroke-width="2"/>
-    <text x="86" y="225" fill="#f2f7ff" font-family="system-ui, sans-serif" font-size="106" font-weight="800" letter-spacing="1">T_RAKON.17</text>
-    <text x="94" y="277" fill="#aee9ff" font-family="monospace" font-size="24" font-weight="bold" letter-spacing="1">TS / TSX · FLUTTER · LARAVEL · FULL-STACK</text>
   </g>
 </svg>
