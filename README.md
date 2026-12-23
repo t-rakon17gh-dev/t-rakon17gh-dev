@@ -1,7 +1,9 @@
 <p align="center">
-  <img src="assets/banner.gif" width="960" alt="">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,flutter,dart,laravel,php,js,java,git,github&amp;theme=dark" alt="">
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,flutter,dart,laravel,php,js,java,git,github&amp;theme=dark" alt="">
+  <a href="https://open.spotify.com/track/7weHG0yOwtAcZ0qBhyODLF">
+    <img src="https://img.shields.io/badge/Hero%27s%20Come%20Back%21%21%20%E2%80%94%20nobodyknows%2B-1DB954?style=for-the-badge&amp;logo=spotify&amp;logoColor=white" alt="Hero&#39;s Come Back!! &#8212; nobodyknows+">
+  </a>
 </p>
